@@ -15,6 +15,8 @@ plt.savefig("product_revenue.png")
 plt.clf()
 df.groupby("region")["revenue"].sum().plot(kind="pie", autopct="%1.1f%%", title="Revenue by Region")
 plt.savefig("region_revenue.png")
+plt.clf()
+
 df.groupby("customer_name")["revenue"].sum().sort_values(ascending=False).head(5).plot(kind="bar", title="Top 5 Customers")
 plt.tight_layout()
 plt.savefig("top_customers.png")
