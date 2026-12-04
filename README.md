@@ -24,7 +24,7 @@ Python (pandas, matplotlib), MySQL, PHP, HTML, CSS
 5. Open http://localhost/sales_dashboard/
 
 ## What I Learned
-Write 2 or 3 lines about what was new for you and the hardest bug you fixed.
+This was my first project connecting Python, MySQL and PHP together. I learned how to load a CSV into MySQL using Python, run SQL queries with GROUP BY, and create charts with pandas and matplotlib. The hardest bug was the Top 5 Customers chart showing the pie chart on top of it. I fixed it by clearing the figure with plt.clf() between charts. I also learned that PHP files must run through Apache on localhost, not from the terminal. 
 
 ## Screenshot
-Add your dashboard screenshot here.
+![Dashboard](dashboard.png)
